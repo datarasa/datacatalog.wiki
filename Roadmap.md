@@ -10,12 +10,12 @@
   <tr>
 <td>1.1</td>
   <td>Drupal configuration</td>
-  <td>P</td>
+  <td>Done</td>
   </tr>
 <tr>
   <td>1.2</td>
   <td>Organic groups</td>
-  <td>P</td>
+  <td>Done</td>
 </tr>
 <tr>
   <td>1.3</td>
