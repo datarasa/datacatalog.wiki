@@ -5,6 +5,5 @@ Users work together to register sources, search, filter, tag, comment on, and ot
 
 To make decisions about your data, you have to understand what you already have – and where you have it. Zoom in and filter on sources of interest. Quickly answer questions about redundancy and integrity. 
 
-<h2>License/h2>
-
-The code is licensed using the <a href="http://www.gnu.org/licenses/gpl-2.0.html">GNU General Public License</a>
+<h2>License</h2>
+The product is licensed using the <a href="http://www.gnu.org/licenses/gpl-2.0.html">GNU General Public License</a>
