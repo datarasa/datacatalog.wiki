@@ -7,7 +7,7 @@ password: guest
 Dashboard presents the activity stream for all Communities.
 <br><br>
 **Communities Tab**<br>
-List all the available communities in the system, user may can subscribe to any communities of his/her interest.
+List all the available communities in the system, user can subscribe to any communities of his/her interest.
 <br><br>
 **Experts Tab**<br>
 This tab list all the Experts available in the system w.r.t Communities.
