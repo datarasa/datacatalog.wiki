@@ -20,12 +20,12 @@
 <tr>
   <td>1.3</td>
   <td>Data Source Wiki</td>
-  <td>P</td>
+  <td>Pending</td>
 </tr>
 <tr>
   <td>1.4</td>
   <td>Catalog Tagging</td>
-  <td>P</td>
+  <td>Pending</td>
 </tr>
 </tbody>
 </table>
@@ -41,47 +41,47 @@
     <tr>
       <td>2.1</td>
       <td>User Management</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.2</td>
       <td>General purpose Wiki</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.3</td>
       <td>Follow stuff</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.4</td>
       <td>Theme design &amp; Development</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.5</td>
       <td>Comments Feature</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.6</td>
       <td>Elastic Search</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.7</td>
       <td>Relationship Graph</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.8</td>
       <td>Install profile (first version)</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>2.9</td>
       <td>Testing &amp; Debugging</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
   </tbody>
 </table>
@@ -97,17 +97,17 @@
     <tr>
       <td>3.1</td>
       <td>Theme design &amp; Development (continued)</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>3.2</td>
       <td>Vert.x (Implementation)</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>3.3</td>
       <td>Relationship Graph (continued)</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
   </tbody>
 </table>
@@ -123,27 +123,27 @@
     <tr>
       <td>4.1</td>
       <td>Vert.x (Implementation)</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>4.2</td>
       <td>Install Profile (distribution)</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>4.3</td>
       <td>Responsive theme</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>4.4</td>
       <td>Testing and Implementation</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
     <tr>
       <td>4.5</td>
       <td>Tutorials</td>
-      <td>P</td>
+      <td>Pending</td>
     </tr>
   </tbody>
 </table>
