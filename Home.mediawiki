@@ -7,3 +7,5 @@ To make decisions about your data, you have to understand what you already have 
 
 <h2>License</h2>
 The product is licensed using the <a href="http://www.gnu.org/licenses/gpl-2.0.html">GNU General Public License</a>
+
+<a href="https://github.com/datarasa/datacatalog/wiki/Roadmap">Roadmap</a>
