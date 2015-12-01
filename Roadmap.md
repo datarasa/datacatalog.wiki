@@ -46,7 +46,7 @@
     <tr>
       <td>2.2</td>
       <td>General purpose Wiki</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.3</td>
