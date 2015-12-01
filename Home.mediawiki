@@ -9,3 +9,5 @@ To make decisions about your data, you have to understand what you already have 
 The product is licensed using the <a href="http://www.gnu.org/licenses/gpl-2.0.html">GNU General Public License</a>
 <br><br>
 <a href="https://github.com/datarasa/datacatalog/wiki/Roadmap">Roadmap</a>
+<br>
+<a href="https://github.com/datarasa/datacatalog/wiki">Documentation</a>
