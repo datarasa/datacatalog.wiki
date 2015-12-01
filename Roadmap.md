@@ -1,4 +1,4 @@
-### DATA CATALOG DEVELOPMENT <a href="http://datacatalog.alphadatainc.com">http://datacatalog.alphadatainc.com</a>
+### DATA CATALOG DEVELOPMENT
 <p>&nbsp;</p>
 **1. MS_NOV_END_2015 INITIAL VERSION - BASIC CONTENT ARCHITECTURE DESIGN**
 <table>
