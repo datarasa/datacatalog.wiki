@@ -65,21 +65,16 @@
     </tr>
     <tr>
       <td>2.6</td>
-      <td>Elastic Search</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>2.7</td>
       <td>Relationship Graph</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.8</td>
+      <td>2.7</td>
       <td>Install profile (first version)</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>2.9</td>
+      <td>2.8</td>
       <td>Testing &amp; Debugging</td>
       <td>Pending</td>
     </tr>
@@ -107,6 +102,11 @@
     <tr>
       <td>3.3</td>
       <td>Relationship Graph (continued)</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>3.4</td>
+      <td>Elastic Search</td>
       <td>Pending</td>
     </tr>
   </tbody>
