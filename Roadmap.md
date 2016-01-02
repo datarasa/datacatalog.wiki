@@ -18,12 +18,12 @@
 <tr>
   <td>1.3</td>
   <td>Data Source Wiki</td>
-  <td>Pending</td>
+  <td>Done</td>
 </tr>
 <tr>
   <td>1.4</td>
   <td>Catalog Tagging</td>
-  <td>Pending</td>
+  <td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -39,7 +39,7 @@
     <tr>
       <td>2.1</td>
       <td>User Management</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.2</td>
@@ -49,7 +49,7 @@
     <tr>
       <td>2.3</td>
       <td>Follow stuff</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.4</td>
