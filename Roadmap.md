@@ -54,27 +54,27 @@
     <tr>
       <td>2.4</td>
       <td>Theme design &amp; Development</td>
-      <td>Pending</td>
+      <td>In Progress</td>
     </tr>
     <tr>
       <td>2.5</td>
       <td>Comments Feature</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.6</td>
       <td>Relationship Graph</td>
-      <td>Pending</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.7</td>
       <td>Install profile (first version)</td>
-      <td>Pending</td>
+      <td>In Progress</td>
     </tr>
     <tr>
       <td>2.8</td>
       <td>Testing &amp; Debugging</td>
-      <td>Pending</td>
+      <td>In Progress</td>
     </tr>
   </tbody>
 </table>
@@ -90,7 +90,7 @@
     <tr>
       <td>3.1</td>
       <td>Theme design &amp; Development (continued)</td>
-      <td>Pending</td>
+      <td>In Progress</td>
     </tr>
     <tr>
       <td>3.2</td>
@@ -100,7 +100,7 @@
     <tr>
       <td>3.3</td>
       <td>Relationship Graph (continued)</td>
-      <td>Pending</td>
+      <td>In Progress</td>
     </tr>
     <tr>
       <td>3.4</td>
