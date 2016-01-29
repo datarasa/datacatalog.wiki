@@ -32,9 +32,9 @@
 <table>
   <tbody>
     <tr>
-      <td>No.</td>
-      <td>Title </td>
-      <td>Status</td>
+      <td width="24">No.</td>
+      <td width="194">Title </td>
+      <td width="58">Status</td>
     </tr>
     <tr>
       <td>2.1</td>
@@ -53,8 +53,8 @@
     </tr>
     <tr>
       <td>2.4</td>
-      <td>Theme design &amp; Development</td>
-      <td>In Progress</td>
+      <td>Theme Design &amp; Development</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>2.5</td>
@@ -69,7 +69,7 @@
     <tr>
       <td>2.7</td>
       <td>Install profile (first version)</td>
-      <td>In Progress</td>
+      <td>On Hold</td>
     </tr>
     <tr>
       <td>2.8</td>
@@ -90,7 +90,7 @@
     <tr>
       <td>3.1</td>
       <td>Theme design &amp; Development (continued)</td>
-      <td>In Progress</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>3.2</td>
@@ -100,17 +100,22 @@
     <tr>
       <td>3.3</td>
       <td>Relationship Graph (continued)</td>
-      <td>In Progress</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>3.4</td>
       <td>Elastic Search</td>
       <td>Pending</td>
     </tr>
+    <tr>
+      <td>3.5</td>
+      <td>Theme Re-design &amp; Development</td>
+      <td>In Progress</td>
+    </tr>
   </tbody>
 </table>
 <p>&nbsp;</p>
-**4. MS_FEB_MID_2016 - FINAL RELEASE**
+**4. MS_FEB_END_2016 - FINAL RELEASE**
 <table>
   <tbody>
     <tr>
@@ -120,26 +125,31 @@
     </tr>
     <tr>
       <td>4.1</td>
+      <td>Theme Re-design &amp; Development</td>
+      <td>In Progress</td>
+    </tr>
+    <tr>
+      <td>4.2</td>
       <td>Vert.x (Implementation)</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>4.2</td>
+      <td>4.3</td>
       <td>Install Profile (distribution)</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>4.3</td>
+      <td>4.4</td>
       <td>Responsive theme</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>4.4</td>
+      <td>4.5</td>
       <td>Testing and Implementation</td>
       <td>Pending</td>
     </tr>
     <tr>
-      <td>4.5</td>
+      <td>4.6</td>
       <td>Tutorials</td>
       <td>Pending</td>
     </tr>
