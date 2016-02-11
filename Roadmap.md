@@ -89,28 +89,18 @@
     </tr>
     <tr>
       <td>3.1</td>
-      <td>Theme design &amp; Development (continued)</td>
+      <td>Theme Design &amp; Development (continued)</td>
       <td>Done</td>
     </tr>
     <tr>
       <td>3.2</td>
-      <td>Vert.x (Implementation)</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>3.3</td>
       <td>Relationship Graph (continued)</td>
       <td>Done</td>
     </tr>
     <tr>
-      <td>3.4</td>
-      <td>Elastic Search</td>
-      <td>Pending</td>
-    </tr>
-    <tr>
-      <td>3.5</td>
+      <td>3.3</td>
       <td>Theme Re-design &amp; Development</td>
-      <td>In Progress</td>
+      <td>Done</td>
     </tr>
   </tbody>
 </table>
@@ -119,9 +109,9 @@
 <table>
   <tbody>
     <tr>
-      <td> No. </td>
-      <td> Title </td>
-      <td> Status</td>
+      <td width="28"> No. </td>
+      <td width="262"> Title </td>
+      <td width="59"> Status</td>
     </tr>
     <tr>
       <td>4.1</td>
@@ -130,26 +120,31 @@
     </tr>
     <tr>
       <td>4.2</td>
-      <td>Vert.x (Implementation)</td>
+      <td>Vert.x (implementation)</td>
       <td>Pending</td>
     </tr>
     <tr>
       <td>4.3</td>
-      <td>Install Profile (distribution)</td>
+      <td>Install Profile (distribution, second version)</td>
       <td>Pending</td>
     </tr>
     <tr>
       <td>4.4</td>
-      <td>Responsive theme</td>
+      <td>Elastic Search</td>
       <td>Pending</td>
     </tr>
     <tr>
       <td>4.5</td>
-      <td>Testing and Implementation</td>
+      <td>Responsive theme</td>
       <td>Pending</td>
     </tr>
     <tr>
       <td>4.6</td>
+      <td>Testing and Implementation</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <td>4.7</td>
       <td>Tutorials</td>
       <td>Pending</td>
     </tr>
