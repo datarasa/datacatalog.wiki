@@ -32,9 +32,9 @@
 <table>
   <tbody>
     <tr>
-      <td width="24">No.</td>
-      <td width="194">Title </td>
-      <td width="58">Status</td>
+      <td>No.</td>
+      <td>Title </td>
+      <td>Status</td>
     </tr>
     <tr>
       <td>2.1</td>
@@ -109,9 +109,9 @@
 <table>
   <tbody>
     <tr>
-      <td width="28"> No. </td>
-      <td width="262"> Title </td>
-      <td width="59"> Status</td>
+      <td> No. </td>
+      <td> Title </td>
+      <td> Status</td>
     </tr>
     <tr>
       <td>4.1</td>
@@ -141,13 +141,13 @@
   </tbody>
 </table>
 <p>&nbsp;</p>
-<p>**5. MS_MAR_END_2016 - INTRANET SERVICES** </p>
+**5. MS_MAR_END_2016 - INTRANET SERVICES**
 <table>
   <tbody>
     <tr>
-      <td width="28"> No. </td>
-      <td width="262"> Title </td>
-      <td width="67"> Status</td>
+      <td> No. </td>
+      <td> Title </td>
+      <td> Status</td>
     </tr>
     <tr>
       <td>5.1</td>
@@ -187,13 +187,13 @@
   </tbody>
 </table>
 <p>&nbsp;</p>
-<p>**6. MS_MID_APR_2016 - FINAL RELEASE** </p>
+**6. MS_MID_APR_2016 - FINAL RELEASE**
 <table>
   <tbody>
     <tr>
-      <td width="28"> No. </td>
-      <td width="262"> Title </td>
-      <td width="67"> Status</td>
+      <td > No. </td>
+      <td > Title </td>
+      <td > Status</td>
     </tr>
     <tr>
       <td>6.1</td>
